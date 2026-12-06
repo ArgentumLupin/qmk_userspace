@@ -1,6 +1,8 @@
-# BOOTLOADER = rp2040
-
+# Bootloader selection
+#BOOTLOADER = rp2040
 SERIAL_DRIVER = vendor
+#BOARD = GENERIC_RP_RP2040
+
 TIO_ENABLE = yes            # Link Time Optimization enabled
 BOOTMAGIC_ENABLE = no       # Enable Bootmagic Lite
 MOUSEKEY_ENABLE = no        # Mouse keys

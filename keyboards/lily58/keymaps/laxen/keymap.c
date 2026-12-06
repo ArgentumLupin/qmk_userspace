@@ -8,6 +8,7 @@ enum layer_number {
   _RAISE,         // left secondary mod layer
   _ADJUST,        // both secondary mods.
   _GAME,          // A gaming mode for blazblue central fiction
+  _GAME2,         // A gaming mode for undertale
   _RIGHT,         // the Right space hold modifier layer
   _LEFT,          // the Left  space hold modifier layer
   _MID,           // holding both space modifier layer
@@ -97,7 +98,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
  *                   `----------------------------'           '------''--------------------'
  */
   [_MID] = LAYOUT(
-  _______,TG(_SEC),TG(_GAME), _______, _______, _______,                  _______, _______, _______, _______, _______, _______,
+  _______,TG(_SEC),TG(_GAME), TG(_GAME2), _______, _______,                  _______, _______, _______, _______, _______, _______,
   _______, _______, _______, _______, _______, _______,                   _______, _______, _______, _______, _______, _______,
   _______, _______, _______, _______, _______, _______,                   _______, _______, _______, _______, _______, _______,
   _______, _______, _______, _______, _______, _______, _______, _______, _______, _______, _______, _______, _______, _______,
@@ -184,10 +185,18 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
  *                   `----------------------------'           '------''--------------------'
  */
   [_GAME] = LAYOUT(
-  XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,                   XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,
-  XXXXXXX, XXXXXXX, XXXXXXX, KC_W,    XXXXXXX, XXXXXXX,                   KC_Y,    KC_U,    KC_I,    KC_O,    KC_P,    XXXXXXX,
-  XXXXXXX, XXXXXXX, KC_A,    KC_S,    KC_D,    XXXXXXX,                   KC_H,    KC_J,    KC_K,    KC_L,    KC_SCLN, XXXXXXX,
-  XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,
+  _______, _______, _______, _______, _______, _______,                   _______, _______, _______, _______, _______, _______,
+  _______, _______, _______, _______, _______, _______,                   _______, _______, _______, _______, _______, _______,
+  _______, _______, _______, _______, _______, _______,                   _______, _______, _______, _______, _______, _______,
+  _______, _______, _______, _______, _______, _______, _______, _______, _______, _______, _______, _______, _______, _______,
+                             XXXXXXX, KC_ESC,  KC_ENT,  KC_SPC,  KC_SPC,  KC_TAB,  XXXXXXX, MO(_MID)
+  ),
+  
+  [_GAME2] = LAYOUT(
+  _______, _______, _______, _______, _______, _______,                   _______, _______, _______, _______, _______, _______,
+  _______, _______, _______, _______, _______, _______,                   _______, _______, KC_UP,   _______, _______, _______,
+  _______, _______, _______, _______, _______, _______,                   _______, KC_LEFT, KC_DOWN, KC_RIGHT, _______, _______,
+  _______, _______, _______, _______, _______, _______, _______, _______, _______, _______, _______, _______, _______, _______,
                              XXXXXXX, KC_ESC,  KC_ENT,  KC_SPC,  KC_SPC,  KC_TAB,  XXXXXXX, MO(_MID)
   )
   
